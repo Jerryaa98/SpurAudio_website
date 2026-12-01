@@ -1,6 +1,6 @@
 # SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification
 
-Project page for SpurAudio (Preprint, 2026).
+Project page for SpurAudio (AAAI 2027).
 
 - **Website:** https://jerryaa98.github.io/SpurAudio_website/
 - **Paper:** https://arxiv.org/abs/2605.13672
